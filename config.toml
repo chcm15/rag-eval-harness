@@ -1,0 +1,41 @@
+[run]
+corpus = "data/corpus"
+golden = "data/golden.jsonl"
+k = [1, 3, 5]
+# Quantos trechos vão como contexto para o gerador.
+context_k = 3
+# Um trecho é relevante se contém esta fração dos termos da evidência.
+min_coverage = 0.6
+# Uma frase da resposta é fiel se esta fração dos termos está no contexto.
+min_support = 0.6
+# Abaixo disso o gerador simulado "responde de memória".
+min_grounding = 0.34
+
+[[strategies]]
+name = "fixo-120"
+kind = "fixed"
+size = 120
+overlap = 0
+
+[[strategies]]
+name = "fixo-300-sobreposicao-60"
+kind = "fixed"
+size = 300
+overlap = 60
+
+[[strategies]]
+name = "fixo-1000"
+kind = "fixed"
+size = 1000
+overlap = 0
+
+[[strategies]]
+name = "frases-2"
+kind = "sentences"
+window = 2
+stride = 1
+
+[[strategies]]
+name = "secoes"
+kind = "sections"
+max_chars = 800

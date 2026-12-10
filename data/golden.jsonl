@@ -1,0 +1,26 @@
+{"id": "q01", "question": "Qual a idade mínima para entrar na rede de hortas sem acompanhante?", "evidence": "Qualquer morador do bairro com mais de 16 anos pode se inscrever na rede de hortas comunitárias.", "facts": ["16 anos"]}
+{"id": "q02", "question": "Que documento preciso levar para fazer a inscrição?", "evidence": "É preciso apresentar um comprovante de residência emitido nos últimos 90 dias.", "facts": ["comprovante de residencia"]}
+{"id": "q03", "question": "Em quanto tempo a coordenação confirma minha inscrição?", "evidence": "A coordenação confirma a inscrição por mensagem em até 5 dias úteis.", "facts": ["5 dias uteis"]}
+{"id": "q04", "question": "Como fico isento da contribuição do mês?", "evidence": "Quem participa de pelo menos dois mutirões no mês fica isento da contribuição daquele mês.", "facts": ["dois mutiroes"]}
+{"id": "q05", "question": "O que acontece se eu atrasar o pagamento por muito tempo?", "evidence": "O pagamento atrasado por mais de 60 dias suspende o acesso ao canteiro até a regularização.", "facts": ["60 dias", "suspende"]}
+{"id": "q06", "question": "Se eu recusar o canteiro oferecido, perco meu lugar na fila?", "evidence": "Quem recusa um canteiro oferecido volta para o fim da lista.", "facts": ["fim da lista"]}
+{"id": "q07", "question": "Qual é a medida de um canteiro individual?", "evidence": "Cada participante recebe um canteiro individual de 2 metros por 1,5 metro.", "facts": ["2 metros por 1,5 metro"]}
+{"id": "q08", "question": "Com que frequência preciso cuidar do meu canteiro?", "evidence": "O canteiro precisa ser cuidado pelo menos uma vez por semana.", "facts": ["uma vez por semana"]}
+{"id": "q09", "question": "Quantos avisos levam à perda do canteiro?", "evidence": "Depois de dois avisos no mesmo semestre, o canteiro é devolvido para a lista de espera.", "facts": ["dois avisos"]}
+{"id": "q10", "question": "Posso plantar uma árvore no meu canteiro?", "evidence": "Árvores e trepadeiras não são permitidas nos canteiros individuais, porque fazem sombra nos vizinhos.", "facts": ["nao sao permitidas"]}
+{"id": "q11", "question": "Qual a punição para quem usa agrotóxico?", "evidence": "Quem usar produto proibido perde o canteiro na hora, sem aviso prévio.", "facts": ["perde o canteiro"]}
+{"id": "q12", "question": "Quantas vezes por ano posso trocar de canteiro?", "evidence": "O participante pode pedir a troca de canteiro uma vez por ano.", "facts": ["uma vez por ano"]}
+{"id": "q13", "question": "Em que horários posso regar com mangueira?", "evidence": "A rega com mangueira é permitida das 6h às 9h e das 17h às 19h.", "facts": ["6h as 9h", "17h as 19h"]}
+{"id": "q14", "question": "Quando a horta deixa de usar a água da chuva e passa para a rede encanada?", "evidence": "Quando o nível das cisternas fica abaixo de 20%, a coordenação avisa no mural e a rega passa a usar a rede encanada.", "facts": ["20%"]}
+{"id": "q15", "question": "Por quanto tempo o gotejamento fica ligado?", "evidence": "O temporizador liga duas vezes por dia, por 15 minutos cada vez.", "facts": ["15 minutos"]}
+{"id": "q16", "question": "Em quanto tempo um registro quebrado é consertado?", "evidence": "Registros quebrados são trocados pela equipe de manutenção em até 48 horas.", "facts": ["48 horas"]}
+{"id": "q17", "question": "Quantas ferramentas posso emprestar ao mesmo tempo?", "evidence": "Cada participante pode pegar até três ferramentas de uma vez.", "facts": ["tres ferramentas"]}
+{"id": "q18", "question": "Preciso de algum curso para usar a roçadeira?", "evidence": "A roçadeira e o triturador de galhos só podem ser usados por quem fez o curso de segurança da rede.", "facts": ["curso de seguranca"]}
+{"id": "q19", "question": "Perdi uma enxada da horta. Qual o prazo para repor?", "evidence": "Quem perde uma ferramenta deve repor uma equivalente em até 30 dias.", "facts": ["30 dias"]}
+{"id": "q20", "question": "Posso jogar resto de carne na composteira?", "evidence": "Carnes, laticínios, óleo e fezes de animais domésticos não são aceitos.", "facts": ["nao sao aceitos"]}
+{"id": "q21", "question": "Quanto tempo o composto leva para ficar pronto?", "evidence": "Cada composteira leva cerca de 90 dias para gerar composto pronto.", "facts": ["90 dias"]}
+{"id": "q22", "question": "Como devo diluir o chorume do minhocário?", "evidence": "O chorume do minhocário é diluído em dez partes de água antes de ir para as plantas.", "facts": ["dez partes de agua"]}
+{"id": "q23", "question": "Quando acontece a feira de trocas?", "evidence": "A feira de trocas acontece no último domingo de cada mês, das 8h às 11h.", "facts": ["ultimo domingo"]}
+{"id": "q24", "question": "Quanto preciso devolver ao banco de sementes?", "evidence": "Quem pega sementes emprestadas devolve o dobro da quantidade depois da colheita.", "facts": ["dobro"]}
+{"id": "q25", "question": "Em que dias são os mutirões?", "evidence": "Os mutirões acontecem no segundo e no quarto sábado do mês, das 8h às 12h.", "facts": ["segundo e no quarto sabado"]}
+{"id": "q26", "question": "Posso vender verduras na feira?", "evidence": "Não é permitido vender produtos dentro da feira.", "facts": ["nao e permitido vender"]}
